@@ -1,12 +1,12 @@
-"""One-Star Review, Written by the Cat.
+"""One-Star Review, Written by the Cat — V2 (resubmit).
 
-Writes the winning review (100 bytes, 20 words) to /output/entry.txt.
+Writes the winning review (68 bytes, 13 words) to /output/entry.txt.
 Pure stdlib only.
 """
 
 import os
 
-REVIEW = "One star. He traded my lap for a keyboard and gasped when my butt joined the call. Told the sunbeam."
+REVIEW = "One star. Dinner was late, so I emailed his boss. From his keyboard."
 
 # Gate: /output/entry.txt must be UTF-8, 1-130 characters, not only whitespace.
 MAX_CHARS = 130
